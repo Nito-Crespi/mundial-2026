@@ -94,6 +94,7 @@ function GroupBlock({ group }: { group: Group }) {
         dataSource={standings}
         columns={columns}
         rowKey="team"
+        scroll={{ x: 'max-content' }}
         pagination={false}
         size="small"
         style={{ marginBottom: 16 }}

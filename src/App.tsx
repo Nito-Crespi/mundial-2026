@@ -5,7 +5,7 @@ import { Navigation } from "./components/Navigation";
 import { MatchesPage } from "./pages/MatchesPage";
 import { GroupsPage } from "./pages/GroupsPage";
 import { StadiumsPage } from "./pages/StadiumsPage";
-import Nito from "./components/Nito";
+import SiteFooter from "./components/SiteFooter";
 
 function App() {
   return (
@@ -21,7 +21,7 @@ function App() {
       }}
     >
       <BrowserRouter>
-        <div style={{ maxWidth: 1400, margin: "0 auto", padding: "24px 16px" }}>
+        <main className="fixture">
           <div className="header-banner">
             <h1>⚽ Mundial 2026 · Fixture</h1>
             <p>
@@ -37,21 +37,8 @@ function App() {
             <Route path="/grupos" element={<GroupsPage />} />
             <Route path="/estadios" element={<StadiumsPage />} />
           </Routes>
-
-          <div
-            style={{
-              marginTop: 40,
-              padding: 16,
-              textAlign: "center",
-              color: "#94a3b8",
-              fontSize: 12,
-            }}
-          >
-            Todos los horarios mostrados están en hora del Este de Estados
-            Unidos (ET).
-          </div>
-        </div>
-        <Nito />
+        </main>
+        <SiteFooter />
       </BrowserRouter>
     </ConfigProvider>
   );

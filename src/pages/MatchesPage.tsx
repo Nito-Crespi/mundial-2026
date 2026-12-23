@@ -186,6 +186,9 @@ export function MatchesPage() {
         ]}
       />
 
+      <Text type="secondary">
+        Todos los horarios mostrados están en hora del Este de Estados Unidos (ET).
+      </Text>
       {filtered.length === 0 ? (
         <Empty description="No hay partidos con esos filtros" />
       ) : (
