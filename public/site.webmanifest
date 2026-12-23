@@ -1,0 +1,21 @@
+{
+  "name": "Mundial 2026 - Fixture",
+  "short_name": "Mundial 2026",
+  "description": "Fixture interactivo de la Copa del Mundo 2026. Seguí la fase de grupos, eliminatorias y resultados.",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#163A2B",
+  "background_color": "#F7F9FC",
+  "display": "standalone",
+  "start_url": "/"
+}

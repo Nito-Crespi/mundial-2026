@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Mundial 2026">
+  <defs>
+    <clipPath id="ball-clip">
+      <circle cx="50" cy="52" r="28"/>
+    </clipPath>
+  </defs>
+  <!-- background -->
+  <rect width="100" height="100" rx="22" fill="#163A2B"/>
+  <!-- ball -->
+  <g clip-path="url(#ball-clip)">
+    <circle cx="50" cy="52" r="28" fill="#F3F6F4"/>
+    <!-- colored panels (host-nation nod) -->
+    <polygon points="50,40 61.5,48.4 57.1,62 42.9,62 38.5,48.4" fill="#1F7A50"/>
+    <path d="M50,40 L50,24 L67,30 L61.5,48.4 Z" fill="#E05A5A"/>
+    <path d="M57.1,62 L72,66 L64,80 L42.9,62 Z" fill="#3D8DD9"/>
+    <!-- panel lines -->
+    <g fill="none" stroke="#163A2B" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+      <polygon points="50,40 61.5,48.4 57.1,62 42.9,62 38.5,48.4"/>
+      <line x1="50" y1="40" x2="50" y2="24"/>
+      <line x1="61.5" y1="48.4" x2="75" y2="40"/>
+      <line x1="57.1" y1="62" x2="70" y2="74"/>
+      <line x1="42.9" y1="62" x2="30" y2="74"/>
+      <line x1="38.5" y1="48.4" x2="25" y2="40"/>
+    </g>
+  </g>
+  <!-- ball outline -->
+  <circle cx="50" cy="52" r="28" fill="none" stroke="#F3F6F4" stroke-width="2.2"/>
+  <!-- top arc / motion lines suggesting world cup energy -->
+  <path d="M28 24 C36 14, 64 14, 72 24" fill="none" stroke="#E8C96A" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M34 18 C40 11, 60 11, 66 18" fill="none" stroke="#E8C96A" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+</svg>
